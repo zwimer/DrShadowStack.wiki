@@ -1,5 +1,3 @@
-# Exceptions
-
 A basic shadow stack can do a lot, however many programs will be killed by it, despite not being hacked. There are multiple reasons a shadow stack may be overly restrictive. This page lists a few of these exceptions, ways to deal with them, and whether or not DrShadowStack handles them.
 
 ---
