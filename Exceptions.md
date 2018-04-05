@@ -10,7 +10,7 @@ A basic shadow stack can do a lot, however many programs will be killed by it, d
 2. [Planned Support](#planned-support)
 	+ [longjmp](#longjmp)
 	+ [Retpoline](#retpoline)
-3. [No Support Planned](no-support-planned)
+3. [No Support Planned](#no-support-planned)
 	+ [Self Modifying code](#self-modifying-code)
 	+ [Misuse of vfork](#misuse-of-vfork)
 
@@ -41,3 +41,15 @@ DrShadowStack will support this in the future.
 In early 2018 the Spectre and Meltdown bugs came to light. To combat these, a patch called retpoline was deployed. Retpoline does not have an equal number of `call` and `ret` instructions. Specifically, retpoline utilizes the following instruction sequence: `push` followed by `ret`. This breaks a default shadow stacks, even Intel CET.
 
 ## No Support Planned
+
+### Self Modifying code
+
+DrShadowStack will not support this.
+
+If a program modifies it's own code as it runs, DrShadowStack will (likely) not work for it, as it also alter's the programs code. Furthermore, if the program alters its own code, it is very possibly it will violate our assumptions about the number of `call` and `ret` instructions.
+
+### Misuse of vfork
+
+DrShadowStack will not support this.
+
+If a program violates the defined use of `vfork`, DrShadowStack will (likely) not work for it, as the child process will be altering the internal state of the parent process, potentially violating our assumptions about the number of `call` and `ret` instructions.
