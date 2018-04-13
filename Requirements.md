@@ -8,3 +8,4 @@ DrShadowStack is only assured to run given the following requirements have been 
 		1. clone
 		1. vfork
 4. None of the [unsupported shadow stack exceptions](https://github.com/zwimer/DrShadowStack/wiki/Exceptions) occur within the program.
+5. The program does not change its own process group. This is used my the program to kill all processes on a mismatch.
