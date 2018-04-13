@@ -1,0 +1,1 @@
+DynamoRIO's recompiled code is `rwx`, not `rx`.
