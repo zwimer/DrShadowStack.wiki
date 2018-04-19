@@ -4,6 +4,7 @@
 2. [YouCompleteMe](https://github.com/Valloric/YouCompleteMe/) vim plugin. The `CMakeLists.txt` file has an option to `set(CMAKE_EXPORT_COMPILE_COMMANDS ON)`, which automatically exports the information needed by YouCompleteMe to compile the program as it is edited.
 3. [Doxygen](http://www.stack.nl/~dimitri/doxygen/) is used to generate documentation for the code.
 4. [github-changelog-generator](https://github.com/skywinder/github-changelog-generator) is used to generate the change log.
+5. [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) is used to format the code.
 
 ## Need to know
 
