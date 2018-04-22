@@ -12,7 +12,7 @@
 1. DynamoRIO (as of April 2018) does not play well with libraries that violate its thread local storage (TLS) assumptions, in their clients. Specifically, if `pthread` libraries are included in the DynamoRIO *client*, the program will not function. The *target* application of the DynamoRIO client *may* use `pthread` libraries or any others, they do not affect DynamoRIO
 	+ Boost filesystem similarly does not play well with DynamoRIO.
 1. Before pushing any code, please run the `run-before-push.sh` script. This will automatically update the changelog and format all `C++` code.
-1. Before creating an issue or a pr, please refer to their respective templates.
+1. Before creating an issue or a pull request, please refer to their respective templates.
 
 ## General
 
