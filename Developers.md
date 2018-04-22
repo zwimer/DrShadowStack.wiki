@@ -5,6 +5,7 @@
 3. [Doxygen](http://www.stack.nl/~dimitri/doxygen/) is used to generate documentation for the code.
 4. [github-changelog-generator](https://github.com/skywinder/github-changelog-generator) is used to generate the change log.
 5. [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) version `7.0.0` is used to format the code.
+6. [Travis CI](https://travis-ci.org/) is used for continuous integration and documentation building.
 
 ## Need to know
 
