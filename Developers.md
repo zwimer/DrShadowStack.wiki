@@ -2,7 +2,7 @@
 
 1. The installation tools
 2. [YouCompleteMe](https://github.com/Valloric/YouCompleteMe/) vim plugin. The `CMakeLists.txt` file has an option to `set(CMAKE_EXPORT_COMPILE_COMMANDS ON)`, which automatically exports the information needed by YouCompleteMe to compile the program as it is edited.
-3. [Doxygen](http://www.stack.nl/~dimitri/doxygen/) is used to generate documentation for the code.
+3. [Doxygen](http://www.stack.nl/~dimitri/doxygen/) is used to generate documentation for the code. This is done *automatically* via Travis CI, however if you wish to do it manually, you will need Doxygen.
 4. [github-changelog-generator](https://github.com/skywinder/github-changelog-generator) is used to generate the change log.
 5. [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) version `7.0.0` is used to format the code.
 6. [Travis CI](https://travis-ci.org/) is used for continuous integration and documentation building.
